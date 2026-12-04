@@ -1,0 +1,45 @@
+1. The system shall allow patients to register using full name, date of birth, mobile number, and verified email address.
+2. The system shall assign a unique Medical Record Number (MRN) to every newly registered patient profile.
+3. The system should provide a user-friendly patient portal so elderly patients can book appointments easily.
+4. The system shall allow patients to search doctors by specialization, clinic branch, language, and available consultation slots.
+5. The system shall return doctor slot availability results within 400ms under 500 concurrent users.
+6. The system shall prevent double-booking of the same physician time slot using atomic database locking.
+7. The system shall allow patients to reschedule or cancel confirmed appointments at least 4 hours before the scheduled start time.
+8. The system shall send automated SMS and email appointment reminders 24 hours and 2 hours before consultation time.
+9. The system shall allow physicians to record chief complaints, vital signs, diagnosis codes (ICD-10), and clinical notes during visits.
+10. The system shall generate structured digital prescriptions specifying medicine name, dosage, frequency, and duration.
+11. The system shall automatically check newly prescribed medications against documented patient drug allergies and warn the physician before saving.
+12. The system shall allow diagnostic lab technicians to upload lab test results and reference ranges linked to the patient MRN.
+13. The system shall highlight abnormal lab values in red and notify the ordering physician within 5 minutes of report upload.
+14. The system shall allow patients to view and download verified lab reports and prescriptions as PDF files.
+15. The system shall support video teleconsultation rooms with WebRTC encryption for remote patient appointments.
+16. The system shall allow billing staff to generate itemized hospital invoices covering consultation, lab tests, and pharmacy charges.
+17. The system shall support insurance claim submission using HL7 FHIR / EDI standard claim payloads.
+18. The system should calculate insurance co-pay amounts reasonably and accurately before discharge.
+19. The system shall keep all patient medical records strictly offline on local clinic workstations without network transmission.
+20. The system shall continuously sync all electronic health records in real-time to the central cloud repository across hospital branches.
+21. The system shall allow nurses to record inpatient medication administration timestamps and dosage verification via barcode scan.
+22. The system shall allow pharmacy staff to dispense prescriptions only after verifying valid physician digital signatures.
+23. The system shall alert pharmacy inventory managers when critical drug stock falls below 10 units or within 30 days of expiry.
+24. The system shall allow hospital administrators to manage staff shift rosters, department assignments, and ward bed occupancy.
+25. The system shall display live ICU and general ward bed availability updated within 5 seconds of admission or discharge.
+26. The system shall enforce Role-Based Access Control (RBAC) restricting clinical records to assigned Doctor, Nurse, Lab Tech, Pharmacist, Billing, and Admin roles.
+27. The system shall require multi-factor authentication (MFA) for all physicians, nurses, and administrators accessing electronic health records.
+28. The system shall lock clinical terminal accounts for 15 minutes after 5 failed login attempts.
+29. The system may automatically log out idle clinical workstations after some time to protect patient privacy.
+30. The system shall encrypt all patient health information (PHI) at rest using AES-256 and in transit using TLS 1.3.
+31. The system shall hash user passwords using Argon2id and never expose PHI fields in URL query parameters or application logs.
+32. The system shall maintain an immutable HIPAA-compliant audit log tracking every view, edit, export, or deletion of patient records with user ID and timestamp.
+33. The system shall prevent unauthorized cross-patient record access by validating patient-provider assignment on every API request.
+34. The system shall allow authorized patients to export their complete medical summary in HL7 FHIR JSON or PDF format.
+35. The system shall ensure database backup at regular intervals.
+36. The system shall perform automated encrypted incremental backups every 4 hours with geo-redundant storage and RPO under 4 hours.
+37. The system shall achieve a Recovery Time Objective (RTO) of under 30 minutes for emergency department systems.
+38. The system shall maintain 99.95% monthly uptime availability for clinical EHR and emergency triage modules.
+39. The system shall load patient summary timelines within 1.5 seconds on standard hospital broadband connections.
+40. The system shall comply with WCAG 2.1 Level AA accessibility standards for patient-facing portals.
+41. The system shall support UTF-8 encoding for multilingual patient names, clinical notes, and prescription instructions.
+42. The system shall maintain detailed logs for all system failures and integration errors.
+43. The system shall securely handle patient PII and follow standard data privacy practices.
+44. The system shall support up to 2,000 concurrent hospital staff users without API latency exceeding 500ms at p95.
+45. The system shall provide emergency break-glass access for ER physicians while mandating reason entry and immediate security officer notification.

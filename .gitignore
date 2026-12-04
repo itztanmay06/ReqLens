@@ -1,0 +1,20 @@
+# Secrets and environment variables (never commit real API keys)
+backend/.env
+.env
+.env.*
+!backend/.env.example
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Runtime uploads and local SQLite database
+backend/uploads/*
+reqlens.db
+*.db
+*.sqlite
+
+# OS & editor files
+.DS_Store
+Thumbs.db

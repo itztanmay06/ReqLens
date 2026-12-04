@@ -1,0 +1,9 @@
+{
+  "name": "reqlens-hybrid-backend",
+  "version": "1.0.0",
+  "description": "Node.js API server for ReqLens communicating with Python spaCy + Pydantic NLP engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
