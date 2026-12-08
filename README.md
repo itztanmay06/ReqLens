@@ -30,7 +30,7 @@ ReqLens scans Software Requirements Specification (SRS) documents (`.pdf`, `.doc
 │   └── app/core/
 │       └── nlp_scanner.py     # Python NLP, scoring, test synthesis & Gemini AI engine
 ├── datasets/                  # Sample multi-domain SRS datasets (E-Commerce, Banking, Healthcare)
-└── diagrams/                  # System Architecture, Workflow, ER & Use Case diagrams
+
 ```
 
 ---
